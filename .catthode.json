@@ -1,0 +1,5 @@
+{
+  "name": "bat",
+  "icon": "fa-solid fa-code",
+  "description": "Syntax highlighter theme for bat (tmTheme)."
+}
