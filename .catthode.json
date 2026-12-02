@@ -1,5 +1,11 @@
 {
   "name": "bat",
-  "icon": "fa-solid fa-code",
-  "description": "Syntax highlighter theme for bat (tmTheme)."
+  "description": "Warm syntax highlighting for the terminal pager and cat replacement.",
+  "keywords": "bat syntax highlighter pager terminal",
+  "icon": {
+    "glyph": "⌁"
+  },
+  "install": {
+    "text": "bat cache --build && bat --theme=catthode"
+  }
 }
